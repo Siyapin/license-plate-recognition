@@ -1,0 +1,10 @@
+# Generated output & local test media
+detected_plates.csv
+*.jpg
+*.jpeg
+*.png
+
+# Notebook / editor artifacts
+.ipynb_checkpoints/
+.vscode/
+.idea/
